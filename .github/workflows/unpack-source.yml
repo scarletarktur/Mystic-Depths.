@@ -6,7 +6,7 @@ on:
 
 permissions:
   contents: write
-  workflows actions: write
+  workflows: write
 
 jobs:
   unpack:
